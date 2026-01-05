@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#3ceeb3"/>
+  <!-- simple bank roof -->
+  <path d="M12 36 L32 20 L52 36 L52 38 L12 38 Z" fill="#ffffff"/>
+  <!-- base -->
+  <rect x="16" y="38" width="32" height="12" rx="2" fill="#ffffff"/>
+  <!-- initials -->
+  <text x="32" y="54" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#03462a" font-weight="700">MB</text>
+</svg>
